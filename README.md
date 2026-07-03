@@ -1,11 +1,11 @@
 # Fleet Management System
 CRUD Studi Kasus Pengelolaan Aset Kendaraan menggunakan PHP Native dan MySQL
 
-Nama : Riri Fauzia Haris
-Nim : 24250007
-Prodi : Sistem Informasi
+- Nama : Riri Fauzia Haris
+- Nim : 24250007
+- Prodi : Sistem Informasi
 
-## Teknologi yang Digunakan
+## Menggunakan
 - PHP Native
 - MySQL
 - Bootstrap 5
